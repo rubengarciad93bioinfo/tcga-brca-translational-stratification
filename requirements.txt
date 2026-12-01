@@ -6,4 +6,5 @@ matplotlib
 seaborn
 requests
 jupyter
-statsmodelslifelines
+statsmodels
+lifelines
